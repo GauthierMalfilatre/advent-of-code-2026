@@ -7,7 +7,7 @@ namespace Day02
     class Program
     {
         public:
-            Program(const std::string& path);
+            Program(const std::string& path, bool needsorting = false);
 
             char Consume(void);
 

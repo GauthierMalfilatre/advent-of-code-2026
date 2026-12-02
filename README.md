@@ -9,8 +9,8 @@ I'm trying to use one different language per day
 ## Results
 Here's my results:
 
-- Day01: 2 stars
-- Day02: 2 stars
+- Day01: 2 stars (Python)
+- Day02: 2 stars (C++)
 - Day03: N/A
 - Day04: N/A
 - Day05: N/A

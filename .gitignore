@@ -4,3 +4,7 @@
 
 # Ignore
 *.txt
+
+# Bin for C/C++
+*.o
+*.out

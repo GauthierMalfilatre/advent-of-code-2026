@@ -2,5 +2,5 @@
 .vscode/
 .idea/
 
-# Random asf bozo
-Yo wazzup
+# Ignore
+*.txt

@@ -1,4 +1,5 @@
-SRC = Main.hs
+SRC =   My.hs \
+		Main.hs
 
 NAME = day03.out
 
